@@ -1,3 +1,5 @@
+![MK-CoreFolio — project banner](assets/banner.svg)
+
 # Backend Systems Architect Portfolio — Kazi Musharraf (MK Knight)
 
 A backend engineering portfolio focused on **APIs, databases and scalable cloud infrastructure** with Node, Python, Django and Firebase — presented through a cinematic, motion-driven UI.
